@@ -1,5 +1,8 @@
 # EcoSync: NASA Space Apps Geospatial Climate Intelligence
 
+[![Year Built](https://img.shields.io/badge/Year%20Built-2025-blue.svg)](#)
+
+
 Environmental monitoring and planetary data visualization platform developed for the NASA Space Apps Challenge using the MERN stack, Deck.gl geospatial layers, and the NASA POWER API.
 
 ```
@@ -49,6 +52,7 @@ EcoSync delivers real-time climate situational awareness by fusing satellite tel
 
 | Parameter | Specification |
 |---|---|
+| Year Built | 2025 |
 | Frontend Framework | React 18, Vite, Deck.gl, Mapbox GL JS |
 | Backend Runtime | Node.js (v18+) with Express.js |
 | Database Engine | MongoDB Community Server / MongoDB Atlas |
